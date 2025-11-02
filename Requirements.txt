@@ -1,0 +1,9 @@
+Copy the below code and run it in command prompt if the modules used in the code are not installed
+
+
+pip install typing_extensions 
+pip install numpy
+pip install opencv-python
+pip install tomlkit
+pip install PyGetWindow
+pip install socket
